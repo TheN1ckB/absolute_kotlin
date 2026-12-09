@@ -87,7 +87,7 @@ fun TextStylesPreview() {
         modifier = Modifier.padding(16.dp),
         verticalArrangement = Arrangement.spacedBy(16.dp)
     ) {
-        // Вариант 1
+        //1
         Text(
             text = text,
             modifier = Modifier.fillMaxWidth(),
@@ -97,14 +97,14 @@ fun TextStylesPreview() {
             textAlign = TextAlign.Center
         )
 
-        // Вариант 2
+        //2
         Text(
             text = text,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis
         )
 
-        // Вариант 3
+        //3
         Text(
             text = text,
             modifier = Modifier.background(Color.Green),
@@ -120,7 +120,7 @@ fun TextStylesPreview() {
 @Composable
 fun CustomStyledButton(modifier: Modifier = Modifier) {
     Button(
-        onClick = { /* Действие при нажатии */ },
+        onClick = { /* action */ },
         modifier = modifier
             .fillMaxWidth()
             .padding(horizontal = 8.dp, vertical = 8.dp),
